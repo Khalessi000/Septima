@@ -12,7 +12,7 @@ body {
 .caja1 {
     background-color: #ffffff;
     border: 2px solid #3700ff;
-    height: 300px;
+    height: 100px;
 }
 
 .caja2 {
@@ -29,7 +29,7 @@ body {
 
 .caja4 {
     background-color: #9c9c9c;
-    border: 2px #3700ff;
+    border: 3px #3700ff;
     height: 300px;
 }
 
@@ -41,7 +41,7 @@ body {
 
 .caja6 {
     background-color: #9c9c9c;
-    border: 2px #3700ff;
+    border: 3px #3700ff;
     height: 300px;
 }
 
